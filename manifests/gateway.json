@@ -1,29 +1,29 @@
 {
-  "version": "1.4.6",
+  "version": "1.4.7",
   "assets": {
     "darwin-arm64": {
-      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.6/permaura-darwin-arm64",
-      "sha256": "d6f53639a67db5494961c58aa1fca40d7b6bb13d56f968bc9e2e27237ca844a4"
+      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.7/permaura-darwin-arm64",
+      "sha256": "4250f5659955d030bae0e86cddbd01726764911cd03749e5f36b99c2b9e98cb0"
     },
     "darwin-amd64": {
-      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.6/permaura-darwin-amd64",
-      "sha256": "8e47c5bedebb2c0f6653f1cd44e137adbc47ef09f508a288bbaefb846ee0ccea"
+      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.7/permaura-darwin-amd64",
+      "sha256": "85847366cf524f004dab944d40663655f507aa7271ada7067ed0b19161397374"
     },
     "linux-amd64": {
-      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.6/permaura-linux-amd64",
-      "sha256": "db12ca11befa90169ce753ede0a836ae7f8e2b526b65415b4ceeca096d165ff0"
+      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.7/permaura-linux-amd64",
+      "sha256": "738f082ef6b01b261c03ab738d880d44d173acb56ebdb7a6b9e330af07d90dae"
     },
     "linux-arm64": {
-      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.6/permaura-linux-arm64",
-      "sha256": "b1dc6bbc205947e6b4fabec279d0e2086cf0dc019cba398df592dd6f0d025c31"
+      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.7/permaura-linux-arm64",
+      "sha256": "65aaade7d2979a6d081c6761b1d72850528e6c0f8b554922e91e0a174214e0a9"
     },
     "win32-amd64": {
-      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.6/permaura-win32-amd64.exe",
-      "sha256": "2b40c63ee7806c9c025e8971c582b4a44449027b9f804c8a03528a1abb725184"
+      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.7/permaura-win32-amd64.exe",
+      "sha256": "47c04390b958954d2b96b442b3dfc420f2c43a42a6456f79a98f37d3b7a11135"
     },
     "win32-arm64": {
-      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.6/permaura-win32-arm64.exe",
-      "sha256": "8085bbdd82684a3218477560b73f086d429e6b282bb3c7da4d95916033d0b38d"
+      "url": "https://github.com/permaura/permaura-dist/releases/download/gateway-v1.4.7/permaura-win32-arm64.exe",
+      "sha256": "99c32199ca4e4bc4e4eede9142c8f6a6ba2ad8c9e234606e04df7df6565c3aec"
     }
   }
 }
